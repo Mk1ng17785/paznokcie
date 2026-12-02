@@ -1,0 +1,54 @@
+*{
+    font-family: Trebuchet MS, sans-serif;
+}
+body{
+    background-color: blanchedalmond;
+    text-align: center;
+}
+aside{
+    width: 20%;
+    float: left;
+}
+.boczny{
+    width: 100%;
+}
+footer{
+    clear: both;
+}
+main{
+    width: 80%;
+    float: left;
+}
+nav{
+    text-align: left;
+    margin-left: 10%;
+}
+.pierwsza, .druga, .trzecia{
+    background-color: salmon;
+    margin-left: 10%;
+    padding: 10px;
+    height: 250px;
+}
+.pierwsza{
+    display: block;
+}
+.druga, .trzecia{
+    display: none;
+}
+button{
+    width: 26%;
+    color: white;
+    border: none;
+    font-size: 200%;
+}
+.pierwszy{
+    background-color: salmon;
+}
+.drugi, .trzeci{
+    background-color: crimson;
+}
+.wzory{
+    width: 70px;
+    margin: 5px;
+    border-radius: 100%;
+}

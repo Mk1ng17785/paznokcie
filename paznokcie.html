@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylizacja paznokci</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <aside>
+        <img class="boczny" src="manicure.jpg" alt="Stylizacja paznokci">
+    </aside>
+    <main>
+        <header>
+            <h1>Twoje wymarzone paznokcie</h1>
+        </header>
+        <nav>
+            <button onmouseover="kolor()" class="pierwszy" id="pierwszy">Kolor</button>
+            <button onmouseover="ksztalt()" class="drugi" id="drugi">Kształt</button>
+            <button onmouseover="wzor()" class="trzeci" id="trzeci">Wzór</button>
+        </nav>
+        <section id="pierwsza" class="pierwsza">
+            <h2>Kolor</h2>
+            <img src="kolory.png" alt="Kolory paznokci"><br>
+            <input type="color" value="#FF0000">
+        </section>
+        <section id="druga" class="druga">
+            <h2>Kształt</h2>
+            <img src="ksztalt.png" alt="Kształty paznokci"><br>
+            <select>
+                <option>migdał</option>
+                <option>zaokrąglony</option>
+                <option>kwadratowy</option>
+                <option>balerina</option>
+                <option>zaokrąglony kwadrat</option>
+            </select>
+        </section>
+        <section id="trzecia" class="trzecia">
+            <h2>Wzór</h2>
+            <p id="wynik"></p>
+            <input type="number" max="10" min="1">
+        </section>
+    </main>
+    <footer>
+        <p>Autor strony: <em>Michał Przybył</em></p>
+    </footer>
+</body>
+</html>
